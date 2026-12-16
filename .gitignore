@@ -1,0 +1,12 @@
+# Unity
+Snake2D/[Ll]ibrary/
+Snake2D/[Tt]emp/
+Snake2D/[Oo]bj/
+Snake2D/[Bb]uild/
+Snake2D/[Bb]uilds/
+Snake2D/[Ll]ogs/
+Snake2D/[Uu]serSettings/
+Snake2D/.vs/
+Snake2D/*.csproj
+Snake2D/*.sln
+Snake2D/*.slnx
